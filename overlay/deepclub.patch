@@ -268,23 +268,23 @@ index 76443f2..059e46e 100644
          }
        }
 diff --git a/AppRelease/release-info.json b/AppRelease/release-info.json
-index 992a018..d3ebf9f 100644
+index 992a018..f213f66 100644
 --- a/AppRelease/release-info.json
 +++ b/AppRelease/release-info.json
 @@ -1,4 +1,4 @@
  {
 -  "version": "1.8.6",
 -  "minimumGatewayVersion": "0.12.4"
-+  "version": "0.1.0",
++  "version": "1.0",
 +  "minimumGatewayVersion": "0.12.0"
  }
 diff --git a/AppRelease/release-notes.md b/AppRelease/release-notes.md
-index c6442a5..e21cd85 100644
+index c6442a5..603a294 100644
 --- a/AppRelease/release-notes.md
 +++ b/AppRelease/release-notes.md
 @@ -1,17 +1,13 @@
 -## 功能更新
-+# DeepClub iOS 0.1.0
++# DeepClub iOS 1.0
  
 -- 工作区会话新增置顶与取消置顶，置顶状态与主机同步，并在各工作区分组内优先显示。
 -- Bot 首页新增可滚动的新建菜单，支持选择 Bot 打开对话或创建群聊；首位选中成员担任管理员，可填写首条消息。
@@ -310,7 +310,7 @@ index c6442a5..e21cd85 100644
 -```
 +该版本的自动检查与模拟器结果分别记录于 owner 仓库的构建证据。真机签名、Universal Link、生产账号和真实跨设备配对需各自验证，不能由模拟器构建结果推定通过。
 diff --git a/DeepSeekHarnessMobile.xcodeproj/project.pbxproj b/DeepSeekHarnessMobile.xcodeproj/project.pbxproj
-index f0777c6..0e17f88 100644
+index f0777c6..51065e4 100644
 --- a/DeepSeekHarnessMobile.xcodeproj/project.pbxproj
 +++ b/DeepSeekHarnessMobile.xcodeproj/project.pbxproj
 @@ -6,21 +6,17 @@
@@ -605,7 +605,7 @@ index f0777c6..0e17f88 100644
  				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
  				CODE_SIGN_STYLE = Automatic;
 -				CURRENT_PROJECT_VERSION = 45;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
  				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
 -				DSH_SHARE_APP_GROUP = "$(LOCAL_APP_GROUP)";
 +				DSH_SHARE_APP_GROUP = "group.net.deepclub.remote";
@@ -618,7 +618,7 @@ index f0777c6..0e17f88 100644
  				);
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).ActionExtension$(LOCAL_EXTENSION_SUFFIX)";
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.ActionExtension";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -669,7 +669,7 @@ index f0777c6..0e17f88 100644
 -				DEVELOPMENT_TEAM = T58RY5HUA7;
 -				DSH_SHARE_APP_GROUP = "group.$(LOCAL_BUNDLE_IDENTIFIER)";
 -				"DSH_SHARE_APP_GROUP[sdk=iphoneos*]" = group.com.lichaofan.dshmobile.t58ry5hua7;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
 +				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
 +				DSH_SHARE_APP_GROUP = "group.net.deepclub.remote";
  				GENERATE_INFOPLIST_FILE = NO;
@@ -682,7 +682,7 @@ index f0777c6..0e17f88 100644
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).ShareExtension";
 -				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "com.lichaofan.dshmobile.ShareExtension-t58ry5hua7";
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.ShareExtension";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -692,7 +692,7 @@ index f0777c6..0e17f88 100644
  				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
  				CODE_SIGN_STYLE = Automatic;
 -				CURRENT_PROJECT_VERSION = 45;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
  				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
 -				DSH_SHARE_APP_GROUP = "$(LOCAL_APP_GROUP)";
 +				DSH_SHARE_APP_GROUP = "group.net.deepclub.remote";
@@ -705,7 +705,7 @@ index f0777c6..0e17f88 100644
  				);
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).ShareExtension$(LOCAL_EXTENSION_SUFFIX)";
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.ShareExtension";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -746,7 +746,7 @@ index f0777c6..0e17f88 100644
 -				DEVELOPMENT_TEAM = T58RY5HUA7;
 -				DSH_SHARE_APP_GROUP = "group.$(LOCAL_BUNDLE_IDENTIFIER)";
 -				"DSH_SHARE_APP_GROUP[sdk=iphoneos*]" = group.com.lichaofan.dshmobile.t58ry5hua7;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
 +				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
 +				DSH_SHARE_APP_GROUP = "group.net.deepclub.remote";
  				GENERATE_INFOPLIST_FILE = NO;
@@ -759,7 +759,7 @@ index f0777c6..0e17f88 100644
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).ActionExtension";
 -				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "com.lichaofan.dshmobile.ActionExtension-t58ry5hua7";
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.ActionExtension";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -782,7 +782,7 @@ index f0777c6..0e17f88 100644
  				CLANG_ENABLE_OBJC_WEAK = NO;
  				CODE_SIGN_STYLE = Automatic;
 -				CURRENT_PROJECT_VERSION = 45;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
  				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
  				GENERATE_INFOPLIST_FILE = NO;
  				INFOPLIST_FILE = AgentLiveActivityWidget/Info.plist;
@@ -792,7 +792,7 @@ index f0777c6..0e17f88 100644
  				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).AgentLiveActivityWidget$(LOCAL_EXTENSION_SUFFIX)";
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.AgentLiveActivityWidget";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -803,7 +803,7 @@ index f0777c6..0e17f88 100644
  				CODE_SIGN_STYLE = Automatic;
 -				CURRENT_PROJECT_VERSION = 45;
 -				DEVELOPMENT_TEAM = T58RY5HUA7;
-+				CURRENT_PROJECT_VERSION = 3;
++				CURRENT_PROJECT_VERSION = 4;
 +				DEVELOPMENT_TEAM = "$(LOCAL_DEVELOPMENT_TEAM)";
  				GENERATE_INFOPLIST_FILE = NO;
  				INFOPLIST_FILE = AgentLiveActivityWidget/Info.plist;
@@ -815,7 +815,7 @@ index f0777c6..0e17f88 100644
 -				MARKETING_VERSION = 1.8.6;
 -				PRODUCT_BUNDLE_IDENTIFIER = "$(LOCAL_BUNDLE_IDENTIFIER).AgentLiveActivityWidget";
 -				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.lichaofan.dshmobile.AgentLiveActivityWidget;
-+				MARKETING_VERSION = 0.1.0;
++				MARKETING_VERSION = 1.0;
 +				PRODUCT_BUNDLE_IDENTIFIER = "net.deepclub.remote.AgentLiveActivityWidget";
  				PRODUCT_NAME = "$(TARGET_NAME)";
  				SDKROOT = iphoneos;
@@ -2726,7 +2726,7 @@ index c56c567..584e3af 100644
    }
  }
 diff --git a/DeepSeekHarnessMobile/Resources/Info.plist b/DeepSeekHarnessMobile/Resources/Info.plist
-index 6c18323..f84798e 100644
+index 6c18323..a5e1fe4 100644
 --- a/DeepSeekHarnessMobile/Resources/Info.plist
 +++ b/DeepSeekHarnessMobile/Resources/Info.plist
 @@ -2,20 +2,20 @@
@@ -2782,7 +2782,7 @@ index 6c18323..f84798e 100644
  	<string>APPL</string>
  	<key>CFBundleShortVersionString</key>
 -	<string>1.8.6</string>
-+	<string>0.1.0</string>
++	<string>1.0</string>
  	<key>CFBundleURLTypes</key>
  	<array>
  		<dict>
@@ -2800,7 +2800,7 @@ index 6c18323..f84798e 100644
  	</array>
  	<key>CFBundleVersion</key>
 -	<string>45</string>
-+	<string>3</string>
++	<string>4</string>
 +	<key>ITSAppUsesNonExemptEncryption</key>
 +	<false/>
  	<key>LSRequiresIPhoneOS</key>
