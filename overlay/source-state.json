@@ -53,15 +53,15 @@
   },
   "AppRelease/release-info.json": {
     "mode": "644",
-    "sha256": "10ca5718eeceadc6a5f1c3812791bae0057931f462dd27c1a3a1ea62f166d918"
+    "sha256": "5606d6052de2a5b1a91718256ed350303d68e8dec294cd87c5b0629b57c731e1"
   },
   "AppRelease/release-notes.md": {
     "mode": "644",
-    "sha256": "4e6192d4c63b3f5f242c7a1992628c0649d2fdab838f8142ced155769dbf264c"
+    "sha256": "d4cf725ac8f5621113269bbcf4a526b3e6a0b81b6ac8bfce380ea501a89970e6"
   },
   "DeepSeekHarnessMobile.xcodeproj/project.pbxproj": {
     "mode": "644",
-    "sha256": "a2ad30f0d04d17f82e9bdab7dd35a346cff2b240370cd1aeaa0f5ccaa292bfad"
+    "sha256": "cadbe9c06ee7df319cd044dc70e778a1121527d76d339817bca8365436d71364"
   },
   "DeepSeekHarnessMobile.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved": {
     "mode": "644",
@@ -2661,7 +2661,7 @@
   },
   "DeepSeekHarnessMobile/Resources/Info.plist": {
     "mode": "644",
-    "sha256": "1f9f210a4c06ebd0fbd3700c6840b831797daa5bd18a4b675c360d97ae478491"
+    "sha256": "e5d96f73c3778ea83ab1815b21431188f7e64ef5a7476df0d205b2cfc91fa2f4"
   },
   "DeepSeekHarnessMobile/Resources/InfoPlist.xcstrings": {
     "mode": "644",

@@ -1,6 +1,6 @@
 {
   "artifacts": {
-    "deepclub.patch": "8be1ba8603cd63199c9bff58e93e09bcffd53ca69dab2c73cf6593d180a64fac",
+    "deepclub.patch": "f80c5c3a21b0ea1cf536c7b590a936221f763847176ddfe37b35ac1c69092e98",
     "new/AgentLiveActivityWidget/Assets.xcassets/DeepClubMark.imageset/Contents.json": "615bc047bbb38c650f8ba1736444b9a6a872382fbb9686ef57f85e33226cab16",
     "new/AgentLiveActivityWidget/Assets.xcassets/DeepClubMark.imageset/deepclub-symbol-dark.svg": "cb1eb0a829f2c42586d05b912eaf80b842dece96838ae3df383e565e3fd34e8d",
     "new/AgentLiveActivityWidget/Assets.xcassets/DeepClubMark.imageset/deepclub-symbol.svg": "12ee7b0f248a9a70be3a6b92e48b91848368822d5e8438ce27983958ca0f85b1",
@@ -21,8 +21,8 @@
     "replace/ActionExtension/Assets.xcassets/ActionIcon.appiconset/ActionIcon.png": "0e3c83e838f0f933e494052c9b5574bd2ceb77024cf3464151188eb11a490e27",
     "replace/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-dark.png": "0c8f9fa36fd08c9f946bee0bdb61bfa8a8a9a16ed14194b15dcc7351e5d86f9f",
     "replace/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png": "807aa317d9105649028c235176edd9cfe7c4dd713dde402c8c8d76bf7c31db7a",
-    "source-state.json": "8934f65e71abe577765989b8c41bddda47e3aa26f4a72444bce7c218a30d72ac",
-    "tree.json": "214febaa78af427842d73403e5988e4b33d3e9e83dfe94a69ff486e41bc89f7a",
+    "source-state.json": "2378613039ecc6bed622eb7e8726527702eafcb5735e88d7dc2506126d07fd36",
+    "tree.json": "73b12873c70fa199d64897ed6071bf47cc800fa3960edd70f0837ec8844e6b14",
     "upstream-state.json": "b27a7263066d4190b4ac6b340b07e7f4c68660480c5a02c3c9a20361e9993a40"
   },
   "schema": 1,
